@@ -112,7 +112,7 @@ function JoinGate({ code, onJoined }: { code: string; onJoined: (s: StoredSessio
 
   return (
     <Shell>
-      <main className="animate-rise-in pb-safe mx-auto max-w-md px-5 pt-6 sm:px-6 sm:pt-16 sm:pb-20">
+      <main className="animate-rise-in mx-auto max-w-md px-5 pt-6 pb-[max(7rem,env(safe-area-inset-bottom))] sm:px-6 sm:pt-16 sm:pb-20">
         <p className="text-[13px] font-medium text-primary-ink">Приглашение в комнату</p>
         <h1 className="mt-2 text-[32px] leading-tight font-semibold tracking-[-0.03em] text-balance">{preview.name}</h1>
         <p className="mt-2 text-[14.5px] text-muted">

@@ -48,7 +48,7 @@ function Sidebar() {
           </button>
         ))}
       </div>
-      <div className="scrollbar-thin min-h-0 flex-1 overflow-y-auto pb-4">{tab === 'people' ? <ParticipantsPanel /> : <HistoryPanel />}</div>
+      <div className="scrollbar-thin min-h-0 flex-1 overflow-y-auto pb-4 lg:pb-24">{tab === 'people' ? <ParticipantsPanel /> : <HistoryPanel />}</div>
     </div>
   )
 }
@@ -112,7 +112,7 @@ export default function RoomView({ online }: { online: boolean }) {
             <div className="my-auto w-full">{revealed ? <ResultsBoard key={snap.round.id} /> : <Table />}</div>
           </div>
           <div className="sticky bottom-0 z-20 border-t border-line bg-surface/90 backdrop-blur-md">
-            <div className="pb-safe mx-auto flex max-w-6xl items-end gap-3 px-3 pt-3 sm:gap-4 sm:px-6">
+            <div className="pb-safe mx-auto flex max-w-6xl items-end gap-3 pt-3 pl-3 pr-20 sm:gap-4 sm:pl-6 lg:pr-6">
               <div className="shrink-0 pb-1">
                 <ReactionButton />
               </div>

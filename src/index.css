@@ -246,6 +246,11 @@
   from { transform: scaleY(0); }
   to { transform: scaleY(1); }
 }
+@keyframes chat-dot {
+  0%, 20% { opacity: 0.2; }
+  50% { opacity: 1; }
+  100% { opacity: 0.2; }
+}
 
 .animate-pop-in { animation: pop-in 0.18s cubic-bezier(0.2, 0.9, 0.3, 1.2) both; }
 .animate-fade-in { animation: fade-in 0.2s ease both; }
@@ -264,6 +269,10 @@
   background: linear-gradient(90deg, var(--surface-2) 0%, var(--surface-3) 50%, var(--surface-2) 100%);
   background-size: 200% 100%;
   animation: shimmer 1.6s linear infinite;
+}
+.chat-dot {
+  opacity: 1;
+  animation: chat-dot 1.2s ease-in-out infinite;
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import FullScreenLoader from './components/brand/FullScreenLoader'
+import AssistantChat from './components/chat/AssistantChat'
 import { ToastProvider } from './components/ui/Toast'
 import { initBackend } from './lib/backend'
 import { useRoute } from './lib/router'
@@ -17,6 +18,7 @@ export default function App() {
   return (
     <ToastProvider>
       {route.name === 'room' ? <RoomPage key={route.code} code={route.code} /> : route.name === 'create' ? <CreateRoom /> : <Home />}
+      <AssistantChat />
     </ToastProvider>
   )
 }

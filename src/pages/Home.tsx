@@ -96,7 +96,7 @@ export default function Home() {
       </main>
 
       {backendStatus.kind === 'local' && backendStatus.reason !== 'forced' && backendStatus.reason !== 'not_configured' && (
-        <div className="pb-safe mx-auto w-full max-w-6xl px-5 sm:px-6">
+        <div className="mx-auto w-full max-w-6xl px-5 pb-[max(6.5rem,env(safe-area-inset-bottom))] sm:px-6">
           <p className="rounded-xl bg-warning-soft px-4 py-3 text-[13px] leading-relaxed text-warning">
             <span className="font-semibold">Локальный режим.</span>{' '}
             {backendStatus.reason === 'schema'

@@ -76,7 +76,7 @@ export default function CreateRoom() {
         <ThemeToggle />
       </header>
 
-      <main className="pb-safe mx-auto grid max-w-5xl gap-12 px-5 pt-2 sm:px-6 sm:pt-4 sm:pb-20 lg:grid-cols-[1fr_300px]">
+      <main className="mx-auto grid max-w-5xl gap-12 px-5 pt-2 pb-[max(7rem,env(safe-area-inset-bottom))] sm:px-6 sm:pt-4 sm:pb-24 lg:grid-cols-[1fr_300px]">
         <form onSubmit={submit} noValidate className="animate-rise-in">
           <button type="button" onClick={() => navigate({ name: 'home' })} className="mb-6 inline-flex items-center gap-1.5 text-[13px] text-muted transition-colors hover:text-ink">
             <ArrowLeft className="h-3.5 w-3.5" /> Назад
